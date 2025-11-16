@@ -1,0 +1,149 @@
+/* header.css */
+
+/* Main container */
+.top {
+  width: 100%;
+  height: 60px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  font-family: Arial, sans-serif;
+}
+
+/* Left section: social icons */
+.topLeft {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.topIcon {
+  font-size: 20px;
+  color: #555;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.topIcon:hover {
+  color: #0077b5;
+}
+
+/* Center section: nav links */
+.topCenter {
+  flex: 1;
+  text-align: center;
+}
+
+.topList {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+.topListItem {
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.topListItem:hover {
+  color: #0077b5;
+}
+
+.link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Right section: login / user info */
+.topRight {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* User info */
+.username {
+  font-weight: 500;
+}
+
+.logoutBtn {
+  padding: 5px 10px;
+  background-color: #0077b5;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.logoutBtn:hover {
+  background-color: #005f8a;
+}
+
+/* Login/Register links on right */
+.topRight .topListItem {
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #0077b5;
+  transition: color 0.3s ease;
+}
+
+.topRight .topListItem:hover {
+  color: #005f8a;
+}
+
+/* Search icon (optional) */
+.topSearchIcon {
+  font-size: 18px;
+  color: #555;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: color 0.3s ease;
+}
+
+.topSearchIcon:hover {
+  color: #0077b5;
+}
+
+/* Responsive for mobile */
+@media screen and (max-width: 768px) {
+  .top {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+
+  .topCenter {
+    margin: 10px 0;
+  }
+
+  .topList {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .topRight {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+.headerRight .headerImg {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}

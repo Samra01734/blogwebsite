@@ -1,0 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f9f9f9;
+  font-family: 'Varela Round', sans-serif;
+}
+
+.App {
+  max-width: 1400px;
+  margin: 0 auto;
+}

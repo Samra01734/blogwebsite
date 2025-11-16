@@ -1,0 +1,18 @@
+.home {
+  display: flex;
+  max-width: 1200px;   /* ------> NEW (Most Important) */
+  margin: auto;        /* ------> Page center */
+}
+
+.posts {
+  flex: 7;             /* Posts ko balanced space */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.sidebar {
+  flex: 3;             /* Sidebar ko enough width */
+  min-width: 250px;    /* ------> Sidebar girne se bach jayega */
+}

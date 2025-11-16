@@ -1,0 +1,97 @@
+.settings {
+  display: flex;
+  margin-top: 50px;
+}
+
+/* LEFT SIDE MAIN CONTENT */
+.settingsWrapper {
+  flex: 9;
+  padding: 20px;
+  position: relative;
+  z-index: 10;  /* VERY IMPORTANT */
+}
+
+/* Title Section */
+.settingsTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.settingsUpdateTitle {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: lightcoral;
+  font-weight: bold;
+}
+
+.settingsDeleteTitle {
+  font-size: 12px;
+  color: red;
+  cursor: pointer;
+}
+
+/* FORM */
+.settingsForm {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 20; /* ENSURES BUTTON IS CLICKABLE */
+}
+
+.settingsForm > label {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+/* PROFILE PIC SECTION */
+.settingsPP {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  gap: 15px;
+}
+
+.settingsPPImg {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.settingsPPIcon {
+  font-size: 30px;
+  cursor: pointer;
+  color: #555;
+}
+
+/* INPUTS */
+.settingsForm > input {
+  color: #555;
+  margin: 10px 0;
+  height: 30px;
+  padding-left: 10px;
+  border: 1px solid lightgray;
+  border-radius: 5px;
+}
+
+/* UPDATE BUTTON */
+.settingsSubmit {
+  align-self: center;
+  width: 150px;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  background-color: teal;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 18px;
+
+  position: relative;
+  z-index: 50; /* FIXES YOUR MAIN ISSUE */
+}
+
+.settingsSubmit:hover {
+  background-color: #008080e0;
+}
